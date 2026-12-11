@@ -54,7 +54,7 @@ suche:
     - "Technischer Redakteur"
     - "Junior"
   orte:
-    - "Würzburg"
+    - "Musterstadt"   # durch deinen Ort ersetzen
   umkreis_km: 20
   max_alter_tage: 60        # lokal erscheinen wenige Stellen - ältere Anzeigen sind oft noch offen
   ergebnisse_pro_quelle: 50 # Obergrenze pro Suchbegriff+Ort und Quelle
@@ -133,8 +133,8 @@ scoring:
     embedded: 40
     promotion: -20
   standort_bonus:
-    - ["Würzburg", 60]
-    - ["Bayern", 30]
+    - ["Musterstadt", 60]
+    - ["Musterregion", 30]
     - ["Remote", 40]
     - ["Homeoffice", 40]
   max_score: 1000
@@ -144,8 +144,8 @@ passung:
   # Beginnt bei 'start'; Bonus-/Malus-Wörter werden addiert (Treffer im Titel
   # zählen anderthalbfach). Schreibweise: Wortanfang genügt ("chemi" trifft
   # Chemie, Chemiker, chemisch); ein "$" am Ende heißt "Wort endet hier".
-  erfahrung_jahre: 2           # deine Berufserfahrung (Wiss. Mitarbeiter seit 07/2024)
-  zentrum: [49.7913, 9.9534]   # Würzburg - Bezugspunkt für die Entfernung
+  erfahrung_jahre: 2           # deine Berufserfahrung (z.B. "Berufsbezeichnung seit MM/JJJJ")
+  zentrum: [52.5200, 13.4050]  # Beispiel: Berlin - durch die Koordinaten deines Ortes ersetzen
   max_entfernung_km: 25        # Suchradius ist 20 km; etwas Spielraum für "ungefähr"
   start: 40
   malus_pro_fehlendem_jahr: 12 # pro Jahr, das die Anzeige mehr verlangt (1 Jahr Toleranz)
